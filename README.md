@@ -14,7 +14,7 @@ applying AI (Artificial Intelligence) insights to modern quality & performance p
 
 ---
 
-### Here in my GitHub repo personal investigations are based on below:
+### Here in my GitHub repo personal investigations/thoughts are based on below:
 
 > Capacity improvement</br>
 > Improving User throughput</br>
@@ -24,7 +24,8 @@ applying AI (Artificial Intelligence) insights to modern quality & performance p
 > Cell coverage, Reshaping coverage</br>
 > Troubleshooting Inconsistent KPIs from clusters</br>
 > AI Powered ML Ops across layers/ Predictive usecases</br>
-> Radio link failure and readaptation</br>
+> Radio link failure detection and readaptation</br>
+> Hardware sequencing with AI Insights</br>
 > SINR and/or RSRP degradation</br>
 > Buffer status monitoring</br>
 > Link adaptation</br>
