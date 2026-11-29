@@ -14,6 +14,30 @@ applying AI (Artificial Intelligence) insights to modern quality & performance p
 
 ---
 
+### Here in my GitHub repo personal investigations are based on below:
+
+> Capacity improvement</br>
+> Improving User throughput</br>
+> Decoupling UL and DL channels</br>
+> Adaptive waveform</br>
+> Beamforming</br>
+> Cell coverage, Reshaping coverage</br>
+> Troubleshooting Inconsistent KPIs from clusters</br>
+> AI Powered ML Ops across layers/ Predictive usecases</br>
+> Radio link failure and readaptation</br>
+> SINR and/or RSRP degradation</br>
+> Buffer status monitoring</br>
+> Link adaptation</br>
+> Optimize dynamic resource allocation for channels (capacity/resource handling)</br>
+> LLM driven RRM and RCA</br>
+> ISAC, MRSS Basics</br>
+> 6G AI Enablers</br>
+> Security hub for cyber threats detection</br>
+> NTN basics</br>
+> etc
+
+---
+
 <!--
 **rajibdash/rajibdash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
