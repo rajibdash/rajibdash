@@ -18,6 +18,7 @@ applying AI (Artificial Intelligence) insights to modern quality & performance p
 
 > Capacity improvement</br>
 > Improving User throughput</br>
+> Mobility HOIT reuction</br>
 > Decoupling UL and DL channels</br>
 > Adaptive waveform</br>
 > Beamforming</br>
