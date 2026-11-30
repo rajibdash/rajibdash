@@ -22,6 +22,7 @@ applying AI (Artificial Intelligence) insights to modern quality & performance p
 > Decoupling UL and DL channels</br>
 > Adaptive waveform</br>
 > Beamforming</br>
+> Fault Handling Agent and application(ML framework)
 > Cell coverage, Reshaping coverage</br>
 > Troubleshooting Inconsistent KPIs from clusters</br>
 > AI Powered ML Ops across layers/ Predictive usecases</br>
