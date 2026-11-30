@@ -18,9 +18,9 @@ applying AI (Artificial Intelligence) insights to modern quality & performance p
 
 ```text
 
-Capacity improvement
+RAN Capacity improvement
 Improving User throughput
-Mobility HOIT reuction
+Mobility HOIT reduction
 Decoupling UL and DL channels
 Adaptive waveform
 massive MIMO Hybrid Beamforming
@@ -40,6 +40,7 @@ ISAC, MRSS Basics
 6G AI Enablers
 Security hub for cyber threats detection
 NTN basics
+DSP/Cycle cost reduction...
 etc
 
 ```
