@@ -40,7 +40,8 @@ ISAC, MRSS Basics
 6G AI Enablers
 Security hub for cyber threats detection
 NTN basics
-DSP/Cycle cost reduction...
+DSP/Cycle cost reduction
+L2/MAC Optimization 
 etc
 
 ```
