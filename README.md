@@ -41,7 +41,8 @@ ISAC, MRSS Basics
 Security hub for cyber threats detection
 NTN basics
 DSP/Cycle cost reduction
-L2/MAC Optimization 
+L2/MAC Optimization
+Modelling (Object, Data & Systems), SF - System Functions
 etc
 
 ```
