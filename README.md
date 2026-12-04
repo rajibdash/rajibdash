@@ -42,7 +42,7 @@ Security hub for cyber threats detection
 NTN basics
 DSP/Cycle cost reduction
 L2/MAC Optimization
-Modelling (Object, Data & Systems), SF - System Functions
+Modelling (Object, Data & Systems,AI/ML), SF - System Functions
 etc
 
 ```
