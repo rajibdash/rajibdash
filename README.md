@@ -10,7 +10,7 @@ An accomplished and seasoned software professional with highly demonstarted expe
 Building scalable RAN solutions (Commercial), flexible architecture/design, improving RAN software quality-security, and 
 applying AI (Artificial Intelligence) insights to modern quality & performance product engineering challenges with 5G/6G.
 
-* Telco APIs and Distributed RAN, Algorithms, 5G/5G-A, 6G, Green6G, AI-Native RAN, Cybersecurity, Sensing etc.
+* Telco grade APIs and Distributed RAN, Algorithms, 5G/5G-A, 6G, Green6G, AI-Native RAN, Cybersecurity, Sensing etc.
 
 ---
 
