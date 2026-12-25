@@ -1,6 +1,6 @@
 ## Hi I am Rajib Dash 👋
 
-[![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Frajibdash&countColor=%23263759)](https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Frajibdash)
+[![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Frajibdash&countColor=%23FF5733)](https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Frajibdash)
 
 ## About me
 An accomplished and seasoned software professional with highly demonstarted experience in wireless communication.
